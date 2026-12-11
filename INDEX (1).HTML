@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cifrador y Descifrador de Archivos</title>
+</head>
+
+<body>
+
+    <h1>Sistema de Cifrado y Descifrado</h1>
+
+    <h2>Seleccionar archivo</h2>
+
+    <input type="file" id="archivo" accept=".txt">
+
+    <p id="nombreArchivo">Ningún archivo seleccionado</p>
+
+    <h3>Contenido del archivo seleccionado:</h3>
+
+    <textarea id="contenido" rows="12" cols="60" placeholder="Aquí aparecerá el contenido del archivo..." readonly>
+    </textarea>
+
+    <br><br>
+
+    <button id="btnCifrar" disabled>
+        Cifrar y descargar
+    </button>
+
+    <button id="btnDescifrar" disabled>
+        Descifrar y descargar
+    </button>
+
+    <button id="btnLimpiar">
+        Limpiar
+    </button>
+
+    <p id="estado"></p>
+
+    <script src="CIFRADOR.JS"></script>
+
+</body>
+
+</html>
